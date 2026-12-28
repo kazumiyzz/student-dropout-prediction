@@ -1,0 +1,18 @@
+[
+  {
+    "Model": "Feedforward Neural Network (MLP)",
+    "Accuracy": 0.713,
+    "Precision": 0.4107,
+    "Recall": 0.5032,
+    "F1-Score": 0.4523,
+    "ROC-AUC": 0.7004
+  },
+  {
+    "Model": "Random Forest",
+    "Accuracy": 0.758,
+    "Precision": 0.4903,
+    "Recall": 0.6985,
+    "F1-Score": 0.5762,
+    "ROC-AUC": 0.805
+  }
+]
