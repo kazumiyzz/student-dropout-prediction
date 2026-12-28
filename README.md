@@ -83,5 +83,4 @@ Evaluasi dilakukan pada **2.000 data uji asli** (murni tanpa augmentasi):
 - **Random Forest** mengungguli **Feedforward Neural Network (MLP)** pada seluruh metrik evaluasi utama, terutama pada **Recall** dan **ROC-AUC**, sehingga lebih efektif mendeteksi mahasiswa yang berisiko mengalami *dropout*.
 - Fitur akademik (`GPA`, `Semester_GPA`, `CGPA`) serta perilaku (`Attendance_Rate`, `Study_Hours_per_Day`, `Stress_Index`) menjadi faktor paling berpengaruh terhadap prediksi *dropout*.
 
-## 6. Tautan Demo Langsung
-- **Live Demo (Streamlit Community Cloud):** [Tambahkan tautan aplikasi Streamlit Anda setelah deploy]
+
